@@ -7,6 +7,12 @@
     "verification": "https://medal.tv/games/geometry-dash/clips/nVHR5UljYB_SNbWok?invite=cr-MSxQeXIsMzc5MDEwMTE2",
     "percentToQualify": "100",
     "password": "Free To Copy",
-    "records": [
+    "records": [|
+        {
+            "user": "puffiballgd",
+            "link": "https://youtu.be/2SdpKjEUhyo",
+            "percent": 100,
+            "hz": 320
+        }
       ]
 }
